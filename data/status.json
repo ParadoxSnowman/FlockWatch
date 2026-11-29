@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-11-28T18:55:53.427108Z",
+  "updated_at": "2026-11-29T00:36:38.613021Z",
   "collector": "public-rss",
-  "queries_ok": 56,
-  "queries_total": 56,
-  "agencies_checked": 15,
+  "queries_ok": 57,
+  "queries_total": 57,
+  "agencies_checked": 16,
   "agency_total": 375,
   "article_cadence_minutes": 60,
   "agency_rotation_hours": 24,
@@ -30,16 +30,16 @@
   "periods_comparable": 13,
   "baseline_items": 596,
   "query_sets": {
-    "accountability": 597,
+    "accountability": 593,
     "agency": 175,
     "baseline": 596,
     "newsroom": 39,
     "opposition": 655,
     "other": 0,
     "owned": 7,
-    "promotional": 180
+    "promotional": 184
   },
-  "records_updated_at": "2026-11-28T18:57:08.475200Z",
+  "records_updated_at": "2026-11-29T00:37:45.117046Z",
   "records_count": 4,
   "records_queries_ok": 3,
   "records_queries_total": 3
