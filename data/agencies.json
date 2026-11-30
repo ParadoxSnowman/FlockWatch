@@ -652,14 +652,7 @@
     "confirmation_type": "Flock transparency portal",
     "documented_at": "2024-04-26",
     "status": "documented",
-    "socials": [
-      {
-        "platform": "YouTube",
-        "url": "https://www.youtube.com/watch/",
-        "verified": false,
-        "discovered_via": "public search"
-      }
-    ],
+    "socials": [],
     "last_checked": "2026-11-29",
     "source_credit": "The News & Observer / Private Eyes"
   },
@@ -699,7 +692,7 @@
     "documented_at": "2024-04-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-14",
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -731,8 +724,15 @@
     "confirmation_type": "Flock transparency portal",
     "documented_at": "2024-04-26",
     "status": "documented",
-    "socials": [],
-    "last_checked": "2026-11-14",
+    "socials": [
+      {
+        "platform": "YouTube",
+        "url": "https://www.youtube.com/watch/",
+        "verified": false,
+        "discovered_via": "public search"
+      }
+    ],
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -765,7 +765,7 @@
     "documented_at": "2025-06-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-14"
+    "last_checked": "2026-11-30"
   },
   {
     "id": "city-of-riverside-police-department-ca",
@@ -777,7 +777,7 @@
     "documented_at": "2024-04-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-14",
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -790,7 +790,7 @@
     "documented_at": "2024-04-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-14",
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -802,8 +802,15 @@
     "confirmation_type": "Flock transparency portal",
     "documented_at": "2024-04-26",
     "status": "documented",
-    "socials": [],
-    "last_checked": "2026-11-14",
+    "socials": [
+      {
+        "platform": "LinkedIn",
+        "url": "https://www.linkedin.com/company/clearlake-capital-group-lp/",
+        "verified": false,
+        "discovered_via": "public search"
+      }
+    ],
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -836,7 +843,7 @@
     "documented_at": "2024-04-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-14",
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -849,7 +856,7 @@
     "documented_at": "2024-04-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-14",
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -862,7 +869,7 @@
     "documented_at": "2024-04-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-14",
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -875,7 +882,7 @@
     "documented_at": "2024-04-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-14",
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -888,7 +895,7 @@
     "documented_at": "2024-04-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-14",
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -901,7 +908,7 @@
     "documented_at": "2024-04-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-14",
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -914,7 +921,7 @@
     "documented_at": "2024-04-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-14",
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -927,7 +934,7 @@
     "documented_at": "2024-04-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-14",
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -940,7 +947,7 @@
     "documented_at": "2024-04-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-14",
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -953,7 +960,7 @@
     "documented_at": "2024-04-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-14",
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -966,7 +973,7 @@
     "documented_at": "2024-04-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-14",
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -979,7 +986,7 @@
     "documented_at": "2024-04-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-14",
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -992,7 +999,7 @@
     "documented_at": "2024-04-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-14",
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -1005,7 +1012,7 @@
     "documented_at": "2024-04-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-14",
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -1018,7 +1025,7 @@
     "documented_at": "2024-04-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-14",
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -1031,7 +1038,7 @@
     "documented_at": "2024-04-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-15",
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -1044,7 +1051,7 @@
     "documented_at": "2024-04-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-15",
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
@@ -1057,7 +1064,7 @@
     "documented_at": "2024-04-26",
     "status": "documented",
     "socials": [],
-    "last_checked": "2026-11-15",
+    "last_checked": "2026-11-30",
     "source_credit": "The News & Observer / Private Eyes"
   },
   {
