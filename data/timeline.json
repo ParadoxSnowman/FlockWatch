@@ -1099,6 +1099,13 @@
       "events_flat": 95,
       "measured": [
         {
+          "jurisdiction": "Woonsocket Police Department, Rhode Island",
+          "event_date": "2026-11-29",
+          "before": 0,
+          "after": 0,
+          "change": 0
+        },
+        {
           "jurisdiction": "Costa Mesa Police Department, California",
           "event_date": "2026-11-28",
           "before": 0,
@@ -1107,13 +1114,6 @@
         },
         {
           "jurisdiction": "Roxboro Police Department, North Carolina",
-          "event_date": "2026-11-26",
-          "before": 0,
-          "after": 0,
-          "change": 0
-        },
-        {
-          "jurisdiction": "Woonsocket Police Department, Rhode Island",
           "event_date": "2026-11-26",
           "before": 0,
           "after": 0,
@@ -2160,6 +2160,13 @@
       "events_flat": 95,
       "measured": [
         {
+          "jurisdiction": "Woonsocket Police Department, Rhode Island",
+          "event_date": "2026-11-29",
+          "before": 0,
+          "after": 0,
+          "change": 0
+        },
+        {
           "jurisdiction": "Costa Mesa Police Department, California",
           "event_date": "2026-11-28",
           "before": 0,
@@ -2168,13 +2175,6 @@
         },
         {
           "jurisdiction": "Roxboro Police Department, North Carolina",
-          "event_date": "2026-11-26",
-          "before": 0,
-          "after": 0,
-          "change": 0
-        },
-        {
-          "jurisdiction": "Woonsocket Police Department, Rhode Island",
           "event_date": "2026-11-26",
           "before": 0,
           "after": 0,
