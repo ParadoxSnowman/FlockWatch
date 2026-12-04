@@ -6,7 +6,7 @@
     "periods_comparable": 14,
     "periods_backfill": 46,
     "provenance": "ok",
-    "baseline_items": 608,
+    "baseline_items": 610,
     "series": [
       {
         "period": "2024-02-05",
@@ -838,9 +838,9 @@
       },
       {
         "period": "2026-08-31",
-        "total": 288,
+        "total": 289,
         "promotional": 8,
-        "critical": 178,
+        "critical": 179,
         "mixed": 0,
         "neutral": 102,
         "baseline_promotional": 4,
@@ -880,14 +880,14 @@
         "mixed": 0,
         "neutral": 63,
         "baseline_promotional": 21,
-        "baseline_critical": 44,
+        "baseline_critical": 45,
         "baseline_mixed": 0,
         "baseline_neutral": 13,
         "opposition_events": 84,
         "agency_posts": 1,
         "sponsored": 0,
-        "baseline_stance_items": 65,
-        "promotional_share": 0.323,
+        "baseline_stance_items": 66,
+        "promotional_share": 0.318,
         "backfill": false
       },
       {
@@ -1072,19 +1072,19 @@
       },
       {
         "period": "2026-11-30",
-        "total": 37,
+        "total": 43,
         "promotional": 0,
-        "critical": 30,
+        "critical": 35,
         "mixed": 0,
-        "neutral": 7,
+        "neutral": 8,
         "baseline_promotional": 0,
-        "baseline_critical": 9,
+        "baseline_critical": 10,
         "baseline_mixed": 0,
         "baseline_neutral": 1,
-        "opposition_events": 7,
+        "opposition_events": 8,
         "agency_posts": 0,
         "sponsored": 0,
-        "baseline_stance_items": 9,
+        "baseline_stance_items": 10,
         "promotional_share": 0.0,
         "backfill": false
       }
@@ -1092,7 +1092,7 @@
     "share_trend": {
       "status": "ok",
       "buckets": 14,
-      "slope_per_period": -0.0045,
+      "slope_per_period": -0.0044,
       "first": 0.069,
       "last": 0.0,
       "direction": "flat"
@@ -1100,22 +1100,29 @@
     "opposition_trend": {
       "status": "ok",
       "buckets": 14,
-      "slope_per_period": -5.6791,
+      "slope_per_period": -5.6505,
       "first": 125,
-      "last": 7,
+      "last": 8,
       "direction": "falling"
     },
     "event_response": {
       "status": "ok",
-      "events_usable": 103,
+      "events_usable": 104,
       "window_days": 30,
       "promotional_before": 26,
       "promotional_after": 0,
       "ratio": 0.0,
       "events_rose": 0,
       "events_fell": 8,
-      "events_flat": 95,
+      "events_flat": 96,
       "measured": [
+        {
+          "jurisdiction": "Placer County Sheriff's Office, California",
+          "event_date": "2026-12-04",
+          "before": 0,
+          "after": 0,
+          "change": 0
+        },
         {
           "jurisdiction": "Clearlake Police Department, California",
           "event_date": "2026-11-30",
@@ -1847,7 +1854,7 @@
     "periods_comparable": 4,
     "periods_backfill": 14,
     "provenance": "ok",
-    "baseline_items": 608,
+    "baseline_items": 610,
     "series": [
       {
         "period": "2024-02-01",
@@ -2103,19 +2110,19 @@
       },
       {
         "period": "2026-09-01",
-        "total": 891,
+        "total": 892,
         "promotional": 41,
-        "critical": 574,
+        "critical": 575,
         "mixed": 0,
         "neutral": 276,
         "baseline_promotional": 29,
-        "baseline_critical": 237,
+        "baseline_critical": 238,
         "baseline_mixed": 0,
         "baseline_neutral": 47,
         "opposition_events": 348,
         "agency_posts": 2,
         "sponsored": 0,
-        "baseline_stance_items": 266,
+        "baseline_stance_items": 267,
         "promotional_share": 0.109,
         "backfill": false
       },
@@ -2157,19 +2164,19 @@
       },
       {
         "period": "2026-12-01",
-        "total": 32,
+        "total": 38,
         "promotional": 0,
-        "critical": 27,
+        "critical": 32,
         "mixed": 0,
-        "neutral": 5,
+        "neutral": 6,
         "baseline_promotional": 0,
-        "baseline_critical": 7,
+        "baseline_critical": 8,
         "baseline_mixed": 0,
         "baseline_neutral": 0,
-        "opposition_events": 5,
+        "opposition_events": 6,
         "agency_posts": 0,
         "sponsored": 0,
-        "baseline_stance_items": 7,
+        "baseline_stance_items": 8,
         "promotional_share": 0.0,
         "backfill": false
       }
@@ -2185,22 +2192,29 @@
     "opposition_trend": {
       "status": "ok",
       "buckets": 4,
-      "slope_per_period": -110.3,
+      "slope_per_period": -110.0,
       "first": 348,
-      "last": 5,
+      "last": 6,
       "direction": "falling"
     },
     "event_response": {
       "status": "ok",
-      "events_usable": 103,
+      "events_usable": 104,
       "window_days": 30,
       "promotional_before": 26,
       "promotional_after": 0,
       "ratio": 0.0,
       "events_rose": 0,
       "events_fell": 8,
-      "events_flat": 95,
+      "events_flat": 96,
       "measured": [
+        {
+          "jurisdiction": "Placer County Sheriff's Office, California",
+          "event_date": "2026-12-04",
+          "before": 0,
+          "after": 0,
+          "change": 0
+        },
         {
           "jurisdiction": "Clearlake Police Department, California",
           "event_date": "2026-11-30",
