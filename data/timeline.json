@@ -6,7 +6,7 @@
     "periods_comparable": 14,
     "periods_backfill": 46,
     "provenance": "ok",
-    "baseline_items": 617,
+    "baseline_items": 619,
     "series": [
       {
         "period": "2024-02-05",
@@ -838,9 +838,9 @@
       },
       {
         "period": "2026-08-31",
-        "total": 288,
+        "total": 289,
         "promotional": 8,
-        "critical": 178,
+        "critical": 179,
         "mixed": 0,
         "neutral": 102,
         "baseline_promotional": 4,
@@ -1072,19 +1072,19 @@
       },
       {
         "period": "2026-11-30",
-        "total": 66,
+        "total": 68,
         "promotional": 0,
-        "critical": 56,
+        "critical": 58,
         "mixed": 0,
         "neutral": 10,
         "baseline_promotional": 0,
-        "baseline_critical": 22,
+        "baseline_critical": 24,
         "baseline_mixed": 0,
         "baseline_neutral": 1,
         "opposition_events": 13,
         "agency_posts": 0,
         "sponsored": 0,
-        "baseline_stance_items": 22,
+        "baseline_stance_items": 24,
         "promotional_share": 0.0,
         "backfill": false
       }
@@ -1875,7 +1875,7 @@
     "periods_comparable": 4,
     "periods_backfill": 14,
     "provenance": "ok",
-    "baseline_items": 617,
+    "baseline_items": 619,
     "series": [
       {
         "period": "2024-02-01",
@@ -2131,9 +2131,9 @@
       },
       {
         "period": "2026-09-01",
-        "total": 891,
+        "total": 892,
         "promotional": 41,
-        "critical": 574,
+        "critical": 575,
         "mixed": 0,
         "neutral": 276,
         "baseline_promotional": 29,
@@ -2185,19 +2185,19 @@
       },
       {
         "period": "2026-12-01",
-        "total": 61,
+        "total": 63,
         "promotional": 0,
-        "critical": 53,
+        "critical": 55,
         "mixed": 0,
         "neutral": 8,
         "baseline_promotional": 0,
-        "baseline_critical": 20,
+        "baseline_critical": 22,
         "baseline_mixed": 0,
         "baseline_neutral": 0,
         "opposition_events": 11,
         "agency_posts": 0,
         "sponsored": 0,
-        "baseline_stance_items": 20,
+        "baseline_stance_items": 22,
         "promotional_share": 0.0,
         "backfill": false
       }
