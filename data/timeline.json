@@ -6,7 +6,7 @@
     "periods_comparable": 14,
     "periods_backfill": 46,
     "provenance": "ok",
-    "baseline_items": 619,
+    "baseline_items": 620,
     "series": [
       {
         "period": "2024-02-05",
@@ -1036,8 +1036,8 @@
       },
       {
         "period": "2026-11-16",
-        "total": 82,
-        "promotional": 1,
+        "total": 81,
+        "promotional": 0,
         "critical": 42,
         "mixed": 0,
         "neutral": 39,
@@ -1072,19 +1072,19 @@
       },
       {
         "period": "2026-11-30",
-        "total": 68,
-        "promotional": 0,
-        "critical": 58,
+        "total": 71,
+        "promotional": 1,
+        "critical": 60,
         "mixed": 0,
         "neutral": 10,
         "baseline_promotional": 0,
-        "baseline_critical": 24,
+        "baseline_critical": 25,
         "baseline_mixed": 0,
         "baseline_neutral": 1,
         "opposition_events": 13,
         "agency_posts": 0,
         "sponsored": 0,
-        "baseline_stance_items": 24,
+        "baseline_stance_items": 25,
         "promotional_share": 0.0,
         "backfill": false
       }
@@ -1875,7 +1875,7 @@
     "periods_comparable": 4,
     "periods_backfill": 14,
     "provenance": "ok",
-    "baseline_items": 619,
+    "baseline_items": 620,
     "series": [
       {
         "period": "2024-02-01",
@@ -2167,8 +2167,8 @@
       },
       {
         "period": "2026-11-01",
-        "total": 256,
-        "promotional": 10,
+        "total": 255,
+        "promotional": 9,
         "critical": 124,
         "mixed": 0,
         "neutral": 122,
@@ -2185,19 +2185,19 @@
       },
       {
         "period": "2026-12-01",
-        "total": 63,
-        "promotional": 0,
-        "critical": 55,
+        "total": 66,
+        "promotional": 1,
+        "critical": 57,
         "mixed": 0,
         "neutral": 8,
         "baseline_promotional": 0,
-        "baseline_critical": 22,
+        "baseline_critical": 23,
         "baseline_mixed": 0,
         "baseline_neutral": 0,
         "opposition_events": 11,
         "agency_posts": 0,
         "sponsored": 0,
-        "baseline_stance_items": 22,
+        "baseline_stance_items": 23,
         "promotional_share": 0.0,
         "backfill": false
       }

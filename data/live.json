@@ -1,5 +1,34 @@
 [
   {
+    "id": "auto-60d1b722e96d8b",
+    "published_at": "2026-12-05T23:44:00Z",
+    "title": "Saline County Sheriff’s Office suspends use of Flock system after deputy charged with alleged misuse - commercial-news.com",
+    "summary": "Saline County Sheriff’s Office suspends use of Flock system after deputy charged with alleged misuse commercial-news.com",
+    "publisher": "commercial-news.com",
+    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQQlJzTGxVazhMOXN3SXRWZV82Q3dIalZjWWJvakR6VmlpZjlFamMwZ1FTcHRPQkRhMDJJY0hGcEtFSjBqNTR6MmFEVEh2ZTVZQlRuUTYwS0xYeGZ2eEtlVnFYc011TWU2SUZTSnpveHhzS1g2QlV0aW85ajNjY1hTc3VZSlpLbHpEMkd1V01qVmEwUjdnME0wNTRQeS1BX2RyVTBvVmkzZGpEUS1TWnMyVWxRbV9YVkRFLXJINl8yc3dfSGNoNXFFWDJWTmZFdE1OX0hJUmZDdWRneVlXOWFkclY4dE1YS0YzVWp2QnVQVmdrVVBWdEoxNld2RzJONFkyWEZlMkY3Z1o1NXBs?oc=5",
+    "domain": "news.google.com",
+    "channel": "news",
+    "disclosure": "editorial",
+    "promotion_score": 0,
+    "stance": "critical",
+    "promotional_hits": 0,
+    "critical_hits": 1,
+    "matched_terms": [],
+    "origin_indicators": [],
+    "query_set": "baseline",
+    "first_seen": "2026-12-06T03:58:17.608425Z",
+    "body_status": "google-redirect",
+    "reuse_group": "mixe-8b6911ac4f1e",
+    "reuse_kind": "mixed",
+    "reuse_role": "later capture",
+    "reuse_containment": 0.667,
+    "shared_shingle_count": 12,
+    "shared_shingle_size": 5,
+    "shared_passage": "saline county sheriff s office suspends use of flock system after deputy charged with alleged misuse",
+    "shared_passage_words": 16,
+    "syndication_group": "mixe-8b6911ac4f1e"
+  },
+  {
     "id": "auto-8db0b2c10cd805",
     "published_at": "2026-12-05T16:00:00Z",
     "title": "Colleton County fired lieutenant over alleged misuse of Flock cameras. Now he faces criminal charge. - Yahoo",
@@ -18,12 +47,12 @@
     "query_set": "baseline",
     "body_status": "google-redirect",
     "first_seen": "2026-12-05T17:12:40.265504Z",
+    "shared_shingle_count": 11,
+    "shared_shingle_size": 5,
     "reuse_group": "reus-214836d9e921",
     "reuse_kind": "reuse",
     "reuse_role": "earliest captured",
     "reuse_containment": 0.688,
-    "shared_shingle_count": 11,
-    "shared_shingle_size": 5,
     "shared_passage": "colleton county fired lieutenant over alleged misuse of flock cameras now he faces criminal charge",
     "shared_passage_words": 15
   },
@@ -44,8 +73,8 @@
     "matched_terms": [],
     "origin_indicators": [],
     "query_set": "baseline",
-    "first_seen": "2026-12-05T23:15:17.182748Z",
     "body_status": "google-redirect",
+    "first_seen": "2026-12-05T23:15:17.182748Z",
     "reuse_group": "reus-214836d9e921",
     "reuse_kind": "reuse",
     "reuse_role": "later capture",
@@ -54,6 +83,30 @@
     "shared_shingle_size": 5,
     "shared_passage": "colleton county fired lieutenant over alleged misuse of flock cameras now he faces criminal charge",
     "shared_passage_words": 15
+  },
+  {
+    "id": "auto-e59443f6301556",
+    "published_at": "2026-12-05T15:12:00Z",
+    "title": "St. Johns County School District - Login",
+    "summary": "Starting July 2025, your student's bus schedule will no longer be available in Home Access Center. Find out how to view the bus schedule using BusPlanner. Department of Children and Families Abuse Hotline 1-800-962-2873. Copyright © 2003-2026 PowerSchool Group LLC and/or its affiliate (s). All rights reserved.",
+    "publisher": "St Pauls Police Department",
+    "url": "https://homeaccess.stjohns.k12.fl.us/",
+    "domain": "homeaccess.stjohns.k12.fl.us",
+    "channel": "news",
+    "disclosure": "editorial",
+    "promotion_score": 0,
+    "stance": "critical",
+    "promotional_hits": 0,
+    "critical_hits": 1,
+    "matched_terms": [],
+    "origin_indicators": [],
+    "query_set": "agency",
+    "jurisdiction": "St Pauls Police Department, North Carolina",
+    "state": "NC",
+    "agency_id": "st-pauls-police-department-nc",
+    "first_seen": "2026-12-06T03:58:17.608425Z",
+    "body_text": "Home Access Center If you are unable to log in, or do not see all of your student(s) listed in HAC, please contact the school. You may now use HAC as an app on your mobile device. Check out the eSchoolPLUS Family App in your app store. Starting July 2025, your student's bus schedule will no longer be available in Home Access Center. Find out how to view the bus schedule using BusPlanner . Department of Children and Families Abuse Hotline 1-800-962-2873",
+    "body_status": "captured"
   },
   {
     "id": "auto-d28262b7fe07ac",
@@ -98,6 +151,31 @@
     "body_text": "Paxton brings the case files and legal research into one workspace. Surface key case facts, research in context, and produce drafts grounded in sources you can verify. Every matter has its own facts, deadlines, and history. Paxton keeps that record at the center of the work, so research and drafting are always grounded in the case. One connected view, from intake through trial. File Ready Drafting Draft motions, briefs, discovery responses, and deposition outlines grounded in the record and relevant law. Matter Intelligent Analysis Find relevant facts, gaps, and contradictions across large case files. Integrated Legal Research Research legal authority against the matter’s facts, procedural posture, and jurisdiction. Connected Litigation Workflow Seamless connection to your current tools - DMS, Claude, Microsoft Word, Outlook, and more. The problem isn’t a lack of legal AI. It’s that the matter record, legal research, and final work product still live in separate workflows. Confidential and Secure Recognizing the sensitive nature of legal work, our platform ensures the confidentiality and security of your data. Paxton operates within a secure closed model, prioritizing the privacy of your legal inquiries and research. Paxton prioritizes security, having achieved SOC 2 compliance, adhering to ISO standards, and complying with HIPAA regulations to ensure the utmost data protection, privacy, and integrity for every client interaction. See how Paxton connects document analysis, legal research, and drafting in one litigation workflow. © 2026 Paxton AI. All Rights Reserved. ‍ Paxton AI provides self-help services at your specific direction. We are not a law firm or a substitute for an attorney or law firm. Communications between you and Paxton AI are protected by our Privacy Policy but not by the attorney-client privilege or as work product. We cannot provide any kind of advice, explanation, opinion, or recommendation about possible legal rights, remedies, defenses, options, selection of forms, or strategies. Your access to our website is subject to our Terms of Service.",
     "body_status": "captured",
     "first_seen": "2026-10-06T07:33:38.306935Z"
+  },
+  {
+    "id": "auto-3f5dc57ece9b11",
+    "published_at": "2026-12-05T03:16:00Z",
+    "title": "The Lawton Instrumental Activities of Daily Living (IADL ...",
+    "summary": "The Lawton Instrumental Activities of Daily Living (IADL) Scale By: Robin Coyne, MSN, RN, AGACNP-BC, Wolters Kluwer of functional status is critical when caring for older adults. Normal changes due to aging, acute illness, worsening chronic illness, and hospitalization can contribute to a decline in the ability to",
+    "publisher": "Lawton Police Department",
+    "url": "https://hign.org/sites/default/files/2020-06/Try_This_General_Assessment_23.pdf",
+    "domain": "hign.org",
+    "channel": "news",
+    "disclosure": "editorial",
+    "promotion_score": 1,
+    "stance": "promotional",
+    "promotional_hits": 1,
+    "critical_hits": 0,
+    "matched_terms": [
+      "instrumental"
+    ],
+    "origin_indicators": [],
+    "query_set": "agency",
+    "jurisdiction": "Lawton Police Department, Oklahoma",
+    "state": "OK",
+    "agency_id": "lawton-police-department-ok",
+    "body_status": "too short",
+    "first_seen": "2026-11-14T03:13:17.725177Z"
   },
   {
     "id": "auto-11fb6846ded414",
@@ -195,7 +273,7 @@
     "query_set": "baseline",
     "body_status": "google-redirect",
     "first_seen": "2026-12-05T07:42:44.236093Z",
-    "reuse_group": "mixe-841a584dca60",
+    "reuse_group": "mixe-8b6911ac4f1e",
     "reuse_kind": "mixed",
     "reuse_role": "later capture",
     "reuse_containment": 0.467,
@@ -203,7 +281,7 @@
     "shared_shingle_size": 5,
     "shared_passage": "suspends use of flock system after deputy charged with alleged misuse",
     "shared_passage_words": 11,
-    "syndication_group": "mixe-841a584dca60"
+    "syndication_group": "mixe-8b6911ac4f1e"
   },
   {
     "id": "auto-203a66237b85b5",
@@ -226,13 +304,13 @@
     "body_status": "google-redirect",
     "shared_shingle_count": 13,
     "shared_shingle_size": 5,
-    "reuse_group": "mixe-841a584dca60",
+    "reuse_group": "mixe-8b6911ac4f1e",
     "reuse_kind": "mixed",
     "reuse_role": "later capture",
     "reuse_containment": 0.684,
     "shared_passage": "saline county sheriff s office suspends use of flock system after deputy charged with alleged misuse capitol",
     "shared_passage_words": 17,
-    "syndication_group": "mixe-841a584dca60"
+    "syndication_group": "mixe-8b6911ac4f1e"
   },
   {
     "id": "auto-9af746457caa34",
@@ -255,13 +333,13 @@
     "first_seen": "2026-12-05T07:42:44.236093Z",
     "shared_shingle_count": 12,
     "shared_shingle_size": 5,
-    "reuse_group": "mixe-841a584dca60",
+    "reuse_group": "mixe-8b6911ac4f1e",
     "reuse_kind": "mixed",
     "reuse_role": "later capture",
     "reuse_containment": 0.667,
     "shared_passage": "saline county sheriff s office suspends use of flock system after deputy charged with alleged misuse",
     "shared_passage_words": 16,
-    "syndication_group": "mixe-841a584dca60"
+    "syndication_group": "mixe-8b6911ac4f1e"
   },
   {
     "id": "auto-1d55d371b4ef05",
@@ -340,8 +418,8 @@
     "matched_terms": [],
     "origin_indicators": [],
     "query_set": "baseline",
-    "first_seen": "2026-12-05T23:15:17.182748Z",
-    "body_status": "google-redirect"
+    "body_status": "google-redirect",
+    "first_seen": "2026-12-05T23:15:17.182748Z"
   },
   {
     "id": "auto-a31ba4acc68b96",
@@ -436,12 +514,12 @@
     "query_set": "baseline",
     "body_status": "google-redirect",
     "first_seen": "2026-12-04T23:55:00.201130Z",
+    "shared_shingle_count": 3,
+    "shared_shingle_size": 5,
     "reuse_group": "reus-173690ad3602",
     "reuse_kind": "reuse",
     "reuse_role": "later capture",
     "reuse_containment": 0.231,
-    "shared_shingle_count": 3,
-    "shared_shingle_size": 5,
     "shared_passage": "for flock camera misuse the columbus dispatch",
     "shared_passage_words": 7
   },
@@ -850,13 +928,13 @@
     "first_seen": "2026-12-04T07:54:30.168251Z",
     "shared_shingle_count": 13,
     "shared_shingle_size": 5,
-    "reuse_group": "mixe-841a584dca60",
+    "reuse_group": "mixe-8b6911ac4f1e",
     "reuse_kind": "mixed",
     "reuse_role": "later capture",
     "reuse_containment": 0.722,
     "shared_passage": "illinois saline county sheriff s office suspends use of flock system after deputy charged with alleged misuse",
     "shared_passage_words": 17,
-    "syndication_group": "mixe-841a584dca60"
+    "syndication_group": "mixe-8b6911ac4f1e"
   },
   {
     "id": "auto-f400b05501fd0d",
@@ -1285,7 +1363,7 @@
     "state": "IL",
     "body_status": "google-redirect",
     "first_seen": "2026-12-04T07:54:30.168251Z",
-    "reuse_group": "mixe-841a584dca60",
+    "reuse_group": "mixe-8b6911ac4f1e",
     "reuse_kind": "mixed",
     "reuse_role": "earliest captured",
     "reuse_containment": 0.722,
@@ -1293,7 +1371,7 @@
     "shared_shingle_size": 5,
     "shared_passage": "illinois saline county sheriff s office suspends use of flock system after deputy charged with alleged misuse",
     "shared_passage_words": 17,
-    "syndication_group": "mixe-841a584dca60"
+    "syndication_group": "mixe-8b6911ac4f1e"
   },
   {
     "id": "auto-bac787aaba611a",
@@ -3255,31 +3333,6 @@
     "shared_passage": "alleged misuse of flock license plate reader system",
     "shared_passage_words": 8,
     "syndication_group": "mixe-054d15af3e3b"
-  },
-  {
-    "id": "auto-a1676dfb7d6326",
-    "published_at": "2026-11-18T20:11:00Z",
-    "title": "The Lawton Instrumental Activities of Daily Living (IADL) Scale",
-    "summary": "The Lawton Instrumental Activities of Daily Living (IADL) Scale By: Robin Coyne, MSN, RN, AGACNP-BC, Wolters Kluwer of functional status is critical when caring for older adults. Normal changes due to aging, acute illness, worsening chronic illness, and hospitalization can contribute to a decline in the ability to",
-    "publisher": "Lawton Police Department",
-    "url": "https://hign.org/sites/default/files/2020-06/Try_This_General_Assessment_23.pdf",
-    "domain": "hign.org",
-    "channel": "news",
-    "disclosure": "editorial",
-    "promotion_score": 1,
-    "stance": "promotional",
-    "promotional_hits": 1,
-    "critical_hits": 0,
-    "matched_terms": [
-      "instrumental"
-    ],
-    "origin_indicators": [],
-    "query_set": "agency",
-    "jurisdiction": "Lawton Police Department, Oklahoma",
-    "state": "OK",
-    "agency_id": "lawton-police-department-ok",
-    "body_status": "too short",
-    "first_seen": "2026-11-14T03:13:17.725177Z"
   },
   {
     "id": "auto-36c5952f1c16a2",
@@ -20347,16 +20400,16 @@
     "critical_hits": 1,
     "matched_terms": [],
     "origin_indicators": [],
-    "query_set": "accountability",
+    "query_set": "promotional",
     "state": "WA",
     "body_status": "google-redirect",
     "first_seen": "2026-11-28T18:55:53.427108Z",
-    "shared_shingle_count": 37,
-    "shared_shingle_size": 8,
     "reuse_group": "synd-3fdbb7ae22d6",
     "reuse_kind": "syndication",
     "reuse_role": "earliest captured",
     "reuse_containment": 0.787,
+    "shared_shingle_count": 37,
+    "shared_shingle_size": 8,
     "shared_passage": "the story is the part you see this is the journalism behind it we take you inside our reporting to reveal the evidence effort and determination that drive the washington post s journalism starting with our investigation into the misuse of flock safety s",
     "shared_passage_words": 44,
     "syndication_group": "synd-3fdbb7ae22d6"
@@ -20889,11 +20942,11 @@
     "shared_passage_words": 32
   },
   {
-    "id": "auto-098268815468c0",
+    "id": "auto-64dbe7b19b23ea",
     "published_at": "2026-09-28T07:00:00Z",
-    "title": "Residents opposing Flock cameras pack Evansville City Council meeting - WFIE | 14 News",
-    "summary": "Residents opposing Flock cameras pack Evansville City Council meeting WFIE | 14 News",
-    "publisher": "WFIE | 14 News",
+    "title": "Residents opposing Flock cameras pack Evansville City Council meeting - 14 News",
+    "summary": "Residents opposing Flock cameras pack Evansville City Council meeting 14 News",
+    "publisher": "14 News",
     "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSlVKZ3JMM3lIWUpFQ3lnT3lfSmFTTFlHSGswTnU4dnBUMXZPV2RKMGY2VVEzVGd4RWF0Y1hQNE9zTTQ5T0Q3ZkVjYTNrbHA0OTlJNnpRZTFjYWFQUnRrNWU1ekszeTZ2TDdFTGNsMzExQkVCYWpuYXJVYnM0SE1iSkZLMGZsdFd6Y1dKS243bENRZFNLd2h6UWhRN1FaTzFwZUxCbTNIZ9IBuwFBVV95cUxOZGJWU3BGQW5TQkQzWnplTHZaM2c1Ul9RaG41STlNZVFlaUc4d2cwaGNtckJUdDczdjFOWDhhODRodHJpb0VIOExRNUFtaGNJUVp0Z3JWTHFscy1TYVh4ZDhCTTg2YVAyNnl0Y1dfQ3ZaYnFrdmVicjljbmQ0dnptMjg0RmxVNENvLVhCbEs0SzVuYWlHdVNJMGp1WmdnQWtlWXF3R1BzTXNTU0c4S25zbDdtNVZOOU1nTnpn?oc=5",
     "domain": "news.google.com",
     "channel": "news",
@@ -26259,11 +26312,11 @@
     "shared_passage_words": 12
   },
   {
-    "id": "auto-0691ebadd6315f",
+    "id": "auto-0b73d8d908448a",
     "published_at": "2026-09-17T07:00:00Z",
-    "title": "Lebanon resident launches petition against Flock Safety cameras ahead of city council vote Tuesday - WCPO 9 Cincinnati",
-    "summary": "Lebanon resident launches petition against Flock Safety cameras ahead of city council vote Tuesday WCPO 9 Cincinnati",
-    "publisher": "WCPO 9 Cincinnati",
+    "title": "Lebanon resident launches petition against Flock Safety cameras ahead of city council vote Tuesday - WCPO 9 News",
+    "summary": "Lebanon resident launches petition against Flock Safety cameras ahead of city council vote Tuesday WCPO 9 News",
+    "publisher": "WCPO 9 News",
     "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOR0t4bk5vbFMtR3BKUzBCeDNESGJWWlRacTVGR1Atc2dDY3ZzN0h5c21pMGUycm9QMUhOVEdUT1ZkbjlZRmFIaWVEaE14dzlMNzVFTmxETW5LY2xHRVNSQlVqU0NIUXo2ckllMXlTWWxDcGhkeGlza2tZMkZaWmoxeXNaeG9JbFpPenVwMEtGVDRIRWZ5ZEl4elc0bk9TQTNiaGZvOE5taHJobFFMSHdHZlZDUzktUEkzdGQ3VWRhTmpFaC1LRXJEOHI0cGdtUTg1?oc=5",
     "domain": "news.google.com",
     "channel": "news",
@@ -43064,12 +43117,12 @@
     "opposition_event": true,
     "body_status": "google-redirect",
     "first_seen": "2026-09-04T09:38:27.096340Z",
+    "shared_shingle_count": 13,
+    "shared_shingle_size": 5,
     "reuse_group": "reus-4b323e2fc2db",
     "reuse_kind": "reuse",
     "reuse_role": "later capture",
     "reuse_containment": 1.0,
-    "shared_shingle_count": 13,
-    "shared_shingle_size": 5,
     "shared_passage": "asheville city council to vote tuesday on ending city's flock camera contract wlos asheville city council to vote tuesday on ending city's flock camera contract wlos",
     "shared_passage_words": 26
   },
@@ -49830,9 +49883,7 @@
     "origin_indicators": [],
     "query_set": "promotional",
     "body_status": "google-redirect",
-    "first_seen": "2026-09-02T11:27:02.398145Z",
-    "shared_shingle_count": 4,
-    "shared_shingle_size": 5
+    "first_seen": "2026-09-02T11:27:02.398145Z"
   },
   {
     "id": "auto-12c40fe9574925",
