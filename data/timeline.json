@@ -6,7 +6,7 @@
     "periods_comparable": 15,
     "periods_backfill": 45,
     "provenance": "ok",
-    "baseline_items": 649,
+    "baseline_items": 647,
     "series": [
       {
         "period": "2024-02-05",
@@ -766,9 +766,9 @@
       },
       {
         "period": "2026-08-10",
-        "total": 115,
+        "total": 116,
         "promotional": 0,
-        "critical": 89,
+        "critical": 90,
         "mixed": 0,
         "neutral": 26,
         "baseline_promotional": 0,
@@ -862,21 +862,21 @@
         "mixed": 0,
         "neutral": 62,
         "baseline_promotional": 21,
-        "baseline_critical": 45,
+        "baseline_critical": 44,
         "baseline_mixed": 0,
         "baseline_neutral": 13,
         "opposition_events": 83,
         "agency_posts": 1,
         "sponsored": 0,
-        "baseline_stance_items": 66,
-        "promotional_share": 0.318,
+        "baseline_stance_items": 65,
+        "promotional_share": 0.323,
         "backfill": false
       },
       {
         "period": "2026-09-21",
-        "total": 173,
+        "total": 174,
         "promotional": 1,
-        "critical": 128,
+        "critical": 129,
         "mixed": 0,
         "neutral": 44,
         "baseline_promotional": 0,
@@ -982,16 +982,16 @@
       },
       {
         "period": "2026-11-02",
-        "total": 65,
+        "total": 64,
         "promotional": 8,
         "critical": 34,
         "mixed": 0,
-        "neutral": 23,
+        "neutral": 22,
         "baseline_promotional": 4,
         "baseline_critical": 13,
         "baseline_mixed": 0,
         "baseline_neutral": 2,
-        "opposition_events": 31,
+        "opposition_events": 30,
         "agency_posts": 0,
         "sponsored": 1,
         "baseline_stance_items": 17,
@@ -1026,7 +1026,7 @@
         "baseline_promotional": 0,
         "baseline_critical": 22,
         "baseline_mixed": 0,
-        "baseline_neutral": 14,
+        "baseline_neutral": 13,
         "opposition_events": 41,
         "agency_posts": 0,
         "sponsored": 0,
@@ -1072,19 +1072,19 @@
       },
       {
         "period": "2026-12-07",
-        "total": 63,
+        "total": 67,
         "promotional": 0,
-        "critical": 33,
+        "critical": 34,
         "mixed": 0,
-        "neutral": 30,
+        "neutral": 33,
         "baseline_promotional": 0,
-        "baseline_critical": 21,
+        "baseline_critical": 20,
         "baseline_mixed": 0,
-        "baseline_neutral": 9,
-        "opposition_events": 34,
+        "baseline_neutral": 10,
+        "opposition_events": 37,
         "agency_posts": 0,
         "sponsored": 0,
-        "baseline_stance_items": 21,
+        "baseline_stance_items": 20,
         "promotional_share": 0.0,
         "backfill": false
       }
@@ -1092,7 +1092,7 @@
     "share_trend": {
       "status": "ok",
       "buckets": 15,
-      "slope_per_period": -0.0054,
+      "slope_per_period": -0.0055,
       "first": 0.069,
       "last": 0.0,
       "direction": "falling"
@@ -1100,9 +1100,9 @@
     "opposition_trend": {
       "status": "ok",
       "buckets": 15,
-      "slope_per_period": -4.8607,
+      "slope_per_period": -4.7929,
       "first": 125,
-      "last": 34,
+      "last": 37,
       "direction": "falling"
     },
     "event_response": {
@@ -1116,6 +1116,13 @@
       "events_fell": 8,
       "events_flat": 106,
       "measured": [
+        {
+          "jurisdiction": "Middleburg Heights Police Department, Ohio",
+          "event_date": "2026-12-11",
+          "before": 0,
+          "after": 0,
+          "change": 0
+        },
         {
           "jurisdiction": "CA",
           "event_date": "2026-12-11",
@@ -1343,13 +1350,6 @@
         {
           "jurisdiction": "Olmsted Falls Police Department, Ohio",
           "event_date": "2026-11-08",
-          "before": 0,
-          "after": 0,
-          "change": 0
-        },
-        {
-          "jurisdiction": "Middleburg Heights Police Department, Ohio",
-          "event_date": "2026-11-07",
           "before": 0,
           "after": 0,
           "change": 0
@@ -1924,7 +1924,7 @@
     "periods_comparable": 4,
     "periods_backfill": 14,
     "provenance": "ok",
-    "baseline_items": 649,
+    "baseline_items": 647,
     "series": [
       {
         "period": "2024-02-01",
@@ -2162,9 +2162,9 @@
       },
       {
         "period": "2026-08-01",
-        "total": 407,
+        "total": 408,
         "promotional": 7,
-        "critical": 286,
+        "critical": 287,
         "mixed": 0,
         "neutral": 114,
         "baseline_promotional": 0,
@@ -2180,19 +2180,19 @@
       },
       {
         "period": "2026-09-01",
-        "total": 894,
+        "total": 895,
         "promotional": 41,
-        "critical": 578,
+        "critical": 579,
         "mixed": 0,
         "neutral": 275,
         "baseline_promotional": 29,
-        "baseline_critical": 238,
+        "baseline_critical": 237,
         "baseline_mixed": 0,
         "baseline_neutral": 47,
         "opposition_events": 347,
         "agency_posts": 2,
         "sponsored": 0,
-        "baseline_stance_items": 267,
+        "baseline_stance_items": 266,
         "promotional_share": 0.109,
         "backfill": false
       },
@@ -2216,16 +2216,16 @@
       },
       {
         "period": "2026-11-01",
-        "total": 255,
+        "total": 254,
         "promotional": 9,
         "critical": 125,
         "mixed": 0,
-        "neutral": 121,
+        "neutral": 120,
         "baseline_promotional": 5,
         "baseline_critical": 66,
         "baseline_mixed": 0,
-        "baseline_neutral": 31,
-        "opposition_events": 140,
+        "baseline_neutral": 30,
+        "opposition_events": 139,
         "agency_posts": 0,
         "sponsored": 1,
         "baseline_stance_items": 71,
@@ -2234,19 +2234,19 @@
       },
       {
         "period": "2026-12-01",
-        "total": 131,
+        "total": 135,
         "promotional": 1,
-        "critical": 91,
+        "critical": 92,
         "mixed": 0,
-        "neutral": 39,
+        "neutral": 42,
         "baseline_promotional": 0,
-        "baseline_critical": 44,
+        "baseline_critical": 43,
         "baseline_mixed": 0,
-        "baseline_neutral": 9,
-        "opposition_events": 46,
+        "baseline_neutral": 10,
+        "opposition_events": 49,
         "agency_posts": 0,
         "sponsored": 0,
-        "baseline_stance_items": 44,
+        "baseline_stance_items": 43,
         "promotional_share": 0.0,
         "backfill": false
       }
@@ -2262,9 +2262,9 @@
     "opposition_trend": {
       "status": "ok",
       "buckets": 4,
-      "slope_per_period": -97.6,
+      "slope_per_period": -96.8,
       "first": 347,
-      "last": 46,
+      "last": 49,
       "direction": "falling"
     },
     "event_response": {
@@ -2278,6 +2278,13 @@
       "events_fell": 8,
       "events_flat": 106,
       "measured": [
+        {
+          "jurisdiction": "Middleburg Heights Police Department, Ohio",
+          "event_date": "2026-12-11",
+          "before": 0,
+          "after": 0,
+          "change": 0
+        },
         {
           "jurisdiction": "CA",
           "event_date": "2026-12-11",
@@ -2505,13 +2512,6 @@
         {
           "jurisdiction": "Olmsted Falls Police Department, Ohio",
           "event_date": "2026-11-08",
-          "before": 0,
-          "after": 0,
-          "change": 0
-        },
-        {
-          "jurisdiction": "Middleburg Heights Police Department, Ohio",
-          "event_date": "2026-11-07",
           "before": 0,
           "after": 0,
           "change": 0
